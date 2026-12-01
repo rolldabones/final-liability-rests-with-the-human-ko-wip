@@ -2,6 +2,19 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.3 (2026-12-01)
+
+Patch release: the Korean house terms approved for grcskorea.com on 30 November 2026 are carried into the manuscript, on Michael Paik's instruction of that day and his rulings of 1 December 2026 (KST). Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
+
+- **The three doctrine sentences** in the approved Korean form wherever the book states them: Slow AI with ~거나 (통제할 수 없거나, 설명할 수 없거나, 감사할 수 없는 AI), so that failing any one test bars deployment, and "배포의 전제 조건"; Informed Intent with 종료 조건, 가동하지 않으며 and 승인자 요건을 갖춘 사람; Final Liability with 결과의 책임 and 이름이 명시된 인간 책임자. The Conclusion's paraphrase of Informed Intent for familiars (사역마) takes 종료 조건 only.
+- **"Owner" as 책임자.** 소유자 becomes 책임자 in every place (70, two of them in the Final Liability sentence), the role names included (시스템 책임자, 결정 책임자, 지정 책임자, 등록부 책임자), since 소유자 reads in Korean as an owner of property. Ownership in the accountability sense becomes 책임 소재 or 책임자 (15 places). The verb 소유하다 ("who owns the model") is not changed in this release.
+- **"Named" as 이름이 명시된** in place of 이름이 특정된 (12 further places).
+- **"Govern" as 통제하다, "governed" as 거버넌스가 적용된**, in place of 거버넌스하다 and 거버넌스되다 (10 places).
+- **GRCnext™ Exits as 출구.** Appendix L's 이탈 becomes 출구 throughout (34 places, particles adjusted), and one 종료(Exits) in Part II becomes 출구(Exits), matching the 출구(Exits) the book already uses. 이탈 in the sense of deviation or defection, outside Appendix L, is unchanged.
+- **Not touched:** the two dated editions (`AI_GRC_Master_Reference_v7_14_KO.md`, `AI_Audit_Due_Diligence_Checklist_v5_3_KO.md`). No 청렴 appears in the manuscript.
+- **Checks:** every rule applied the same number of times to the manuscript of record and to the 33 parts; `split_markdown.py --verify`: 33 parts rebuild the manuscript byte for byte (936,665 bytes); no part size in the index changes. Status unchanged: 초벌 번역, 저자 검토 중.
+- README and `CITATION.cff` to v0.3.3. No file is added, removed, renamed or moved.
+
 ## v0.3.2 (2026-11-26)
 
 Patch release: the two Korean instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
