@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.4 (2026-12-08)
+
+Patch release: a same-day correction of law, carried from English v1.12.13, on Michael Paik's ruling of 8 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **Chapter 3, European Union status box, and Chapter 14, the evidence pipeline paragraph.** Directive (EU) 2024/2853 applies to products placed on the market or put into service after 8 December 2026 (Article 2(1), as corrected by the corrigendum of 7 May 2026, OJ L, 2026/90364; consolidated text read on EUR-Lex on 8 December 2026). Chapter 3 read 12월 9일 후, which excluded 9 December. Chapter 14 read 12월 9일 이후, which gave the right first day. Both omitted products put into service. Both now read 2026년 12월 8일 후에, with 사용 개시, the manuscript's own term for "put into service". The Chapter 3 verification note records the re-verification of this sentence only.
+- **Not touched:** the two dated editions, which state only the transposition deadline, still 9 December 2026 (Article 22(1)). The section added to Chapter 13 in English v1.12.12 is not translated here.
+- **Checks:** the manuscript of record and the two reading parts changed together; `split_markdown.py --verify` confirms that the 33 parts rebuild the manuscript byte for byte. Status unchanged: 초벌 번역, 저자 검토 중.
+- README and `CITATION.cff` to v0.3.4. No file is added, removed, renamed or moved.
+
 ## v0.3.3 (2026-12-01)
 
 Patch release: the Korean house terms approved for grcskorea.com on 30 November 2026 are carried into the manuscript, on Michael Paik's instruction of that day and his rulings of 1 December 2026 (KST). Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
