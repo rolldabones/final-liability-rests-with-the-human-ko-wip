@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.5 (2026-12-12)
+
+Patch release: the section added to Chapter 15 in English v1.12.14, *The Organization Is the Harness* (조직이 하네스다), carried into the Korean edition the same night on Michael Paik's ruling of 12 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **Chapter 15, 조직이 하네스다, after 진단에서 아키텍처로,** and one sentence in 이 장에서 한 일. Translated in 한다체 under the term rulings of 10 November 2026: 본인-대리인, 배포자, 대리법 제3차 리스테이트먼트, EU 인공지능법 (제3조제1호, 제3조제4호), 거버넌스, 리스크 관리 및 컴플라이언스, 독트린, 완료의 정의, 과실에 의한 부실표시. New terms: 하네스 (harness), 신인관계 (fiduciary relationship), Lean AI(린 AI). The two quotations are given in Korean with the English in parentheses. Sources as in English v1.12.14.
+- **Not touched:** the section added to Chapter 13 in English v1.12.12 is still not translated.
+- **Checks:** the manuscript of record and the Chapter 15 reading part changed together; `split_markdown.py --verify` confirms that the 33 parts rebuild the manuscript byte for byte (943,647 bytes); the reading index gives the Chapter 15 part's new size (51 KB). Status unchanged: 초벌 번역, 저자 검토 중.
+- README and `CITATION.cff` to v0.3.5; the citation abstract names English v1.12.14 for Chapter 15. No file is added, removed, renamed or moved.
+
 ## v0.3.4 (2026-12-08)
 
 Patch release: a same-day correction of law, carried from English v1.12.13, on Michael Paik's ruling of 8 December 2026 (KST). Prepared with Claude, approved by Michael Paik.

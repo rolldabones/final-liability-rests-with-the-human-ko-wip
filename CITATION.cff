@@ -5,11 +5,11 @@ authors:
   - family-names: "Paik"
     given-names: "Son-U Michael"
     alias: "백선우"
-version: 0.3.4
-date-released: "2026-12-08"
+version: 0.3.5
+date-released: "2026-12-12"
 license: CC-BY-NC-SA-4.0
 repository-code: "https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip"
-abstract: "Korean edition of the book manuscript developing the Final Liability doctrine, translated from English v1.12.0, with Chapter 15 corrected to English v1.12.3, and with Appendices I and J. Status: 초벌 번역, 저자 검토 중 (machine draft under the author's review)."
+abstract: "Korean edition of the book manuscript developing the Final Liability doctrine, translated from English v1.12.0, with Chapter 15 corrected to English v1.12.3 and extended to English v1.12.14, and with Appendices I and J. Status: 초벌 번역, 저자 검토 중 (machine draft under the author's review)."
 references:
   - type: book
     title: "Final Liability Rests with the Human"
