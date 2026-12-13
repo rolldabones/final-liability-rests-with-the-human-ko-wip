@@ -6,7 +6,7 @@
 
 **백선우**
 
-GRC Solutions Korea 대표이사(CEO)
+GRC Solutions Korea 설립자
 
 > **상태: 초벌 번역, 저자 검토 중 (machine draft under the author's review).** 영어판 v1.12.0(2026년 11월 10일)을 기계 번역한 초벌 원고로, 저자가 한 줄씩 검토하고 있다. 완성된 번역이 아니다. 검토가 끝날 때까지 기준 텍스트는 [영어판](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip)이다.
 
@@ -3886,7 +3886,7 @@ GDPR 제35조에 따라 데이터 보호 영향평가(DPIA)도 요구되는 경�
 
 *거버넌스, 대항력, 그리고 AI 책무성이 여전히 가능한 조건에 관하여*
 
-백선우 \| GRC Solutions Korea 대표이사(CEO)
+백선우 \| GRC Solutions Korea 설립자
 
 **거버넌스에는 속도 문제가 있다. AI에는 없다.**
 
@@ -4054,7 +4054,7 @@ Slow AI는 그들이 그 일을 하는 데 필요한 기록을 제공한다. 그
 
 *백선우*
 
-GRC Solutions Korea 대표이사(CEO)
+GRC Solutions Korea 설립자
 
 **인용 출처**
 

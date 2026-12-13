@@ -2,6 +2,14 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.6 (2026-12-13)
+
+Patch release: the credit line in the Korean bylines, on Michael Paik's instruction of 13 December 2026 (KST) that his title at GRC Solutions Korea is Founder, not CEO. Prepared with Claude, approved by Michael Paik.
+
+- **Bylines.** "GRC Solutions Korea 대표이사(CEO)" now reads "GRC Solutions Korea 설립자" in the README masthead, the file of record's title page and its first part, and Appendix H's byline and signature. 설립자 is the word grcskorea.com uses for Founder.
+- **`manuscript/`:** the two parts that carry those lines change exactly as the source; no size in the index changes.
+- README and `CITATION.cff` to v0.3.6. Status unchanged: 초벌 번역, 저자 검토 중. The English edition carries the same correction in v1.12.15.
+
 ## v0.3.5 (2026-12-12)
 
 Patch release: the section added to Chapter 15 in English v1.12.14, *The Organization Is the Harness* (조직이 하네스다), carried into the Korean edition the same night on Michael Paik's ruling of 12 December 2026 (KST). Prepared with Claude, approved by Michael Paik.

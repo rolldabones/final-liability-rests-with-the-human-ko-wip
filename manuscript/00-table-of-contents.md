@@ -9,7 +9,7 @@
 
 **백선우**
 
-GRC Solutions Korea 대표이사(CEO)
+GRC Solutions Korea 설립자
 
 > **상태: 초벌 번역, 저자 검토 중 (machine draft under the author's review).** 영어판 v1.12.0(2026년 11월 10일)을 기계 번역한 초벌 원고로, 저자가 한 줄씩 검토하고 있다. 완성된 번역이 아니다. 검토가 끝날 때까지 기준 텍스트는 [영어판](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip)이다.
 
