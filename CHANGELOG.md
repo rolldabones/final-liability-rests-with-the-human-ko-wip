@@ -2,6 +2,13 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.7 (2026-12-15)
+
+Patch release: the English title given in parentheses after 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」, on Michael Paik's instruction of 15 December 2026 (KST). "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title, the authoritative text, is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`AI_GRC_Master_Reference_v7_14_KO.md`, one line, and the `master-reference/` part that carries it:** the dated edition v7.14 does not re-version.
+- README and `CITATION.cff` to v0.3.7. Status unchanged: 초벌 번역, 저자 검토 중. The English edition carries the same correction in v1.12.16.
+
 ## v0.3.6 (2026-12-13)
 
 Patch release: the credit line in the Korean bylines, on Michael Paik's instruction of 13 December 2026 (KST) that his title at GRC Solutions Korea is Founder, not CEO. Prepared with Claude, approved by Michael Paik.
