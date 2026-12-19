@@ -2,16 +2,24 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.8 (2026-12-19)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The translation and its status are unchanged: 초벌 번역, 저자 검토 중. A further December release, as an exception to one release per repository per month.
+
+- **README, 번역 방식 and How it was made:** still say that the text was translated by AI under the author's review, and no longer name the product.
+- **`CHANGELOG.md`:** the credit is removed from earlier entries. Nothing else in them changes.
+- README and `CITATION.cff` to v0.3.8.
+
 ## v0.3.7 (2026-12-15)
 
-Patch release: the English title given in parentheses after 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」, on Michael Paik's instruction of 15 December 2026 (KST). "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title, the authoritative text, is unchanged. Prepared with Claude, approved by Michael Paik.
+Patch release: the English title given in parentheses after 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」, on Michael Paik's instruction of 15 December 2026 (KST). "...and the Establishment of a Foundation for Trust" now reads "...and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title, the authoritative text, is unchanged.
 
 - **`AI_GRC_Master_Reference_v7_14_KO.md`, one line, and the `master-reference/` part that carries it:** the dated edition v7.14 does not re-version.
 - README and `CITATION.cff` to v0.3.7. Status unchanged: 초벌 번역, 저자 검토 중. The English edition carries the same correction in v1.12.16.
 
 ## v0.3.6 (2026-12-13)
 
-Patch release: the credit line in the Korean bylines, on Michael Paik's instruction of 13 December 2026 (KST) that his title at GRC Solutions Korea is Founder, not CEO. Prepared with Claude, approved by Michael Paik.
+Patch release: the credit line in the Korean bylines, on Michael Paik's instruction of 13 December 2026 (KST) that his title at GRC Solutions Korea is Founder, not CEO.
 
 - **Bylines.** "GRC Solutions Korea 대표이사(CEO)" now reads "GRC Solutions Korea 설립자" in the README masthead, the file of record's title page and its first part, and Appendix H's byline and signature. 설립자 is the word grcskorea.com uses for Founder.
 - **`manuscript/`:** the two parts that carry those lines change exactly as the source; no size in the index changes.
@@ -19,7 +27,7 @@ Patch release: the credit line in the Korean bylines, on Michael Paik's instruct
 
 ## v0.3.5 (2026-12-12)
 
-Patch release: the section added to Chapter 15 in English v1.12.14, *The Organization Is the Harness* (조직이 하네스다), carried into the Korean edition the same night on Michael Paik's ruling of 12 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Patch release: the section added to Chapter 15 in English v1.12.14, *The Organization Is the Harness* (조직이 하네스다), carried into the Korean edition the same night on Michael Paik's ruling of 12 December 2026 (KST).
 
 - **Chapter 15, 조직이 하네스다, after 진단에서 아키텍처로,** and one sentence in 이 장에서 한 일. Translated in 한다체 under the term rulings of 10 November 2026: 본인-대리인, 배포자, 대리법 제3차 리스테이트먼트, EU 인공지능법 (제3조제1호, 제3조제4호), 거버넌스, 리스크 관리 및 컴플라이언스, 독트린, 완료의 정의, 과실에 의한 부실표시. New terms: 하네스 (harness), 신인관계 (fiduciary relationship), Lean AI(린 AI). The two quotations are given in Korean with the English in parentheses. Sources as in English v1.12.14.
 - **Not touched:** the section added to Chapter 13 in English v1.12.12 is still not translated.
@@ -28,7 +36,7 @@ Patch release: the section added to Chapter 15 in English v1.12.14, *The Organiz
 
 ## v0.3.4 (2026-12-08)
 
-Patch release: a same-day correction of law, carried from English v1.12.13, on Michael Paik's ruling of 8 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Patch release: a same-day correction of law, carried from English v1.12.13, on Michael Paik's ruling of 8 December 2026 (KST).
 
 - **Chapter 3, European Union status box, and Chapter 14, the evidence pipeline paragraph.** Directive (EU) 2024/2853 applies to products placed on the market or put into service after 8 December 2026 (Article 2(1), as corrected by the corrigendum of 7 May 2026, OJ L, 2026/90364; consolidated text read on EUR-Lex on 8 December 2026). Chapter 3 read 12월 9일 후, which excluded 9 December. Chapter 14 read 12월 9일 이후, which gave the right first day. Both omitted products put into service. Both now read 2026년 12월 8일 후에, with 사용 개시, the manuscript's own term for "put into service". The Chapter 3 verification note records the re-verification of this sentence only.
 - **Not touched:** the two dated editions, which state only the transposition deadline, still 9 December 2026 (Article 22(1)). The section added to Chapter 13 in English v1.12.12 is not translated here.
@@ -37,7 +45,7 @@ Patch release: a same-day correction of law, carried from English v1.12.13, on M
 
 ## v0.3.3 (2026-12-01)
 
-Patch release: the Korean house terms approved for grcskorea.com on 30 November 2026 are carried into the manuscript, on Michael Paik's instruction of that day and his rulings of 1 December 2026 (KST). Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
+Patch release: the Korean house terms approved for grcskorea.com on 30 November 2026 are carried into the manuscript, on Michael Paik's instruction of that day and his rulings of 1 December 2026 (KST).
 
 - **The three doctrine sentences** in the approved Korean form wherever the book states them: Slow AI with ~거나 (통제할 수 없거나, 설명할 수 없거나, 감사할 수 없는 AI), so that failing any one test bars deployment, and "배포의 전제 조건"; Informed Intent with 종료 조건, 가동하지 않으며 and 승인자 요건을 갖춘 사람; Final Liability with 결과의 책임 and 이름이 명시된 인간 책임자. The Conclusion's paraphrase of Informed Intent for familiars (사역마) takes 종료 조건 only.
 - **"Owner" as 책임자.** 소유자 becomes 책임자 in every place (70, two of them in the Final Liability sentence), the role names included (시스템 책임자, 결정 책임자, 지정 책임자, 등록부 책임자), since 소유자 reads in Korean as an owner of property. Ownership in the accountability sense becomes 책임 소재 or 책임자 (15 places). The verb 소유하다 ("who owns the model") is not changed in this release.
@@ -50,7 +58,7 @@ Patch release: the Korean house terms approved for grcskorea.com on 30 November 
 
 ## v0.3.2 (2026-11-26)
 
-Patch release: the two Korean instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: the two Korean instruments stated as dated editions. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **`AI_GRC_Master_Reference_v7_14_KO.md` and `AI_Audit_Due_Diligence_Checklist_v5_3_KO.md`:** a note under each title, in Korean and English, says the file follows the English v7.14 or v5.3 and no later one, and is not updated. The English instruments went on to v7.16 and v5.5 and are themselves dated editions from the same day; the Korean ones will not mirror them. The same note is in the first derived part under `master-reference/`.
 - **The manuscript translation is unchanged** and remains under the author's line review.
@@ -58,7 +66,7 @@ Patch release: the two Korean instruments stated as dated editions. On Michael P
 
 ## v0.3.1 (2026-11-25)
 
-Patch release, 25 November 2026 (KST): the author's Korean name in the edition's Korean bylines, on Michael Paik's ruling of 25 November 2026 that the Korean repositories credit him as 백선우, as the Slow AI Kitchen's Korean pages already do. Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
+Patch release, 25 November 2026 (KST): the author's Korean name in the edition's Korean bylines, on Michael Paik's ruling of 25 November 2026 that the Korean repositories credit him as 백선우, as the Slow AI Kitchen's Korean pages already do.
 
 - **Bylines.** 백선우 in place of Son-U Michael Paik in the README masthead, the file of record's title page and its first part, and Appendix H's byline and signature (with the credit line as GRC Solutions Korea 대표이사(CEO), as the title page writes it). The Korean citation in the README reads 백선우(Son-U Michael Paik), so the entry still matches the English edition.
 - **Kept in English.** The README's English section, LICENSE.md (the copyright line), this changelog and the commit identity keep Son-U Michael Paik. CITATION.cff keeps the family and given names and adds alias 백선우. The amendment note in Appendix I that records "Michael Paik의 명시적 결정" is a record of a ruling in the English instrument and is left as written.
@@ -66,7 +74,7 @@ Patch release, 25 November 2026 (KST): the author's Korean name in the edition's
 
 ## v0.3.0 (2026-11-25)
 
-Minor release, 25 November 2026 (KST): the Korean title, the subtitle and the register of the repository's own pages revised after feedback from a Korean reader, who proposed a more natural rendering of the README. Michael Paik ruled on 25 November 2026 to adopt the title, a subtitle faithful to the English, and the polite register for READMEs only. Prepared with Claude (claude-opus-5-5), approved by Michael Paik.
+Minor release, 25 November 2026 (KST): the Korean title, the subtitle and the register of the repository's own pages revised after feedback from a Korean reader, who proposed a more natural rendering of the README. Michael Paik ruled on 25 November 2026 to adopt the title, a subtitle faithful to the English, and the polite register for READMEs only.
 
 - **Title.** 최종 책임은 인간에게 있다 becomes 최종 책임은 인간이 진다 ("bears", the idiomatic verb for liability), reversing the ruling of 10 November 2026. Changed everywhere outside this changelog: the README, the file of record and its 33 parts (the heading and every navigation line), the parts index, LICENSE.md and CITATION.cff. The same rendering is carried into the two body passages that translate the doctrine's name as a sentence: the Preface poem's refrain (Final Liability는 / 인간이 진다) and the short form in Chapter 1 (**Final Liability**는 인간이 진다). Appendix J's 인간에게 귀속된다 is a different rendering and is left for the line review.
 - **Subtitle.** 에이전틱 시스템 시대 becomes AI 에이전트 시대, from the reader's proposal; the rest stays faithful to *A Practitioner's Guide to Governed AI in the Age of Agentic Systems*. The reader's 신뢰·거버넌스 원칙 was not taken, because it adds "trust" and drops "Practitioner's Guide", which the English text of record does not support.
@@ -76,7 +84,7 @@ Minor release, 25 November 2026 (KST): the Korean title, the subtitle and the re
 
 ## v0.2.7 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): the mirror lines of English book v1.12.4 to v1.12.6 that correct no fact, carried in translation, with the author's line review of the same day (account-maintenance `OPEN-ITEMS.md` item 49(b)). Translated by Claude (claude-opus-5-5) from the English text of record; laid out beside the English with the changed words, and approved by Michael Paik on 16 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): the mirror lines of English book v1.12.4 to v1.12.6 that correct no fact, carried in translation, with the author's line review of the same day (account-maintenance `OPEN-ITEMS.md` item 49(b)). Translated from the English text of record; laid out beside the English with the changed words, and approved by Michael Paik on 16 November 2026.
 
 - **Chapter 3, regulatory status boxes (English v1.12.5):** the box introduction allows a later date; the United States federal box states Executive Orders 14365 and 14409 as the English does, with the date of the read; the states box re-dates Texas and New York City.
 - **Chapters 7 and 16 (English v1.12.4):** who carries the obligation; the four elements no single function binds; the General Counsel's signature on the design, not on operations; the chapter summary's four components; no signature outside the risk appetite; the three attributes in the edition's list form (결정권, 감독권, 개입할 권한); the General Counsel sentence.
@@ -86,7 +94,7 @@ Patch release, 16 November 2026 (KST): the mirror lines of English book v1.12.4 
 
 ## v0.2.6 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): the three corrections of substance of English book v1.12.5, carried in translation on Michael Paik's ruling of 16 November 2026 (account-maintenance `OPEN-ITEMS.md` item 49(b)). Translated by Claude (claude-opus-5-5) in the session of that day, from the English text of record. Status unchanged: 초벌 번역, 저자 검토 중; the three passages join the line review. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): the three corrections of substance of English book v1.12.5, carried in translation on Michael Paik's ruling of 16 November 2026 (account-maintenance `OPEN-ITEMS.md` item 49(b)). Translated in the session of that day, from the English text of record. Status unchanged: 초벌 번역, 저자 검토 중; the three passages join the line review.
 
 - **Appendix J, Part 1:** the December 2025 order is no longer called the most recent; Executive Orders 14365 and 14409 are named, as in English v7.15.
 - **Appendix J, Part 12, Texas:** the affirmative defense for NIST AI RMF compliance, which the statute does not give, is replaced by the safe harbor of Tex. Bus. & Com. Code § 552.105(e), and the cure period applies to every noticed violation (§ 552.104). The rest of the entry, which English v7.15 also restates, is left for the line review.
@@ -96,7 +104,7 @@ Patch release, 16 November 2026 (KST): the three corrections of substance of Eng
 
 ## v0.2.5 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): the author's line review of the Chapter 15 text added in v0.2.3 (account-maintenance `OPEN-ITEMS.md` item 48(b)). The two new paragraphs and the eight changed passages were laid out beside English v1.12.3 with a literal back-translation; Michael Paik approved the review's recommendations on 16 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): the author's line review of the Chapter 15 text added in v0.2.3 (account-maintenance `OPEN-ITEMS.md` item 48(b)). The two new paragraphs and the eight changed passages were laid out beside English v1.12.3 with a literal back-translation; Michael Paik approved the review's recommendations on 16 November 2026.
 
 - **Terms.** particularized facts = 구체적이고 특정된 사실(particularized facts), where v0.2.3 dropped "particularized"; yellow flag = 주의 신호(yellow flag), so that it pairs with 경고 신호 for red flag; red-flag liability 귀속된다, the edition's word for "attaches", replacing 붙는다. Accepted as rendered in v0.2.3: 제소 청구(demand), 기업적 타격(corporate trauma), 형평법원 규칙(Court of Chancery Rule) 23.1.
 - **Wording.** The Arize passage attaches "as the 2021 complaint described it" to Boeing's board, as the English does, not to the crash; the *Caremark* defense passage reads 경영진의 문서화된 대응 (management's documented responses).
@@ -105,13 +113,13 @@ Patch release, 16 November 2026 (KST): the author's line review of the Chapter 1
 
 ## v0.2.4 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): three links to the English instruments pinned to the version this edition translates. English book v1.12.5 reissued Appendices I and J as v5.4 and v7.15 and removed v5.3 and v7.14 from its main branch, so the status lines of `AI_Audit_Due_Diligence_Checklist_v5_3_KO.md` and `AI_GRC_Master_Reference_v7_14_KO.md`, and the same line in the first `master-reference/` part, pointed at files that no longer exist there (account-maintenance class F2). Each now points to the file at the English tag v1.12.0. The `master-reference/` index's sentence that each part corresponds to the English part of the same name now names English v1.12.0, because v1.12.5 renamed two English parts. No translated text changes; the corrections of English v1.12.5 are not carried here and are reported for the line review. README and CITATION.cff to v0.2.4. Status unchanged: 초벌 번역, 저자 검토 중. Prepared with Claude, approved by Michael Paik.
+Patch release, 16 November 2026 (KST): three links to the English instruments pinned to the version this edition translates. English book v1.12.5 reissued Appendices I and J as v5.4 and v7.15 and removed v5.3 and v7.14 from its main branch, so the status lines of `AI_Audit_Due_Diligence_Checklist_v5_3_KO.md` and `AI_GRC_Master_Reference_v7_14_KO.md`, and the same line in the first `master-reference/` part, pointed at files that no longer exist there (account-maintenance class F2). Each now points to the file at the English tag v1.12.0. The `master-reference/` index's sentence that each part corresponds to the English part of the same name now names English v1.12.0, because v1.12.5 renamed two English parts. No translated text changes; the corrections of English v1.12.5 are not carried here and are reported for the line review. README and CITATION.cff to v0.2.4. Status unchanged: 초벌 번역, 저자 검토 중.
 
 - `master-reference/` confirmed with `split_markdown.py --verify`, byte for byte.
 
 ## v0.2.3 (2026-11-16)
 
-Patch release, 16 November 2026 (KST): Chapter 15 carries, in translation, the correction of English v1.12.3 for *In re The Boeing Co. Derivative Litigation*, Consol. C.A. No. 2024-1210-MTZ (Del. Ch. Aug. 13, 2026), on Michael Paik's instruction of that day that the Korean edition take the corresponding changes now. Translated by Claude (claude-opus-5-5) in the remediation session, in the terms the chapter already uses; case names, citations and pinpoints in English, as the edition writes them. README and CITATION.cff to v0.2.3, in lockstep. Status unchanged: 초벌 번역, 저자 검토 중 (machine draft under the author's review); the two new paragraphs and the eight changed sentences join the line review (`account-maintenance` `OPEN-ITEMS.md` item 48(b)).
+Patch release, 16 November 2026 (KST): Chapter 15 carries, in translation, the correction of English v1.12.3 for *In re The Boeing Co. Derivative Litigation*, Consol. C.A. No. 2024-1210-MTZ (Del. Ch. Aug. 13, 2026), on Michael Paik's instruction of that day that the Korean edition take the corresponding changes now. Translated in the remediation session, in the terms the chapter already uses; case names, citations and pinpoints in English, as the edition writes them. README and CITATION.cff to v0.2.3, in lockstep. Status unchanged: 초벌 번역, 저자 검토 중 (machine draft under the author's review); the two new paragraphs and the eight changed sentences join the line review (`account-maintenance` `OPEN-ITEMS.md` item 48(b)).
 
 - **Chapter 15, mirroring the English:** the count of decisions in the trajectory; the opening of the *Sanford* paragraph; two new paragraphs on the 2026 decision after the *Sanford* commentary; the trajectory paragraph; the Arize paragraph; the *Caremark* defense paragraph; the disclosure-reality paragraph, with the scienter standard restated; the pleading-stage paragraph; the chapter summary. The English glossary sub-entry has no counterpart here, because this edition translates v1.12.0, which has no glossary.
 - `manuscript/16-chapter-15-principal-agent-risk-at-machine-speed.md` re-derived from the corrected file of record, its Korean navigation lines unchanged (the account's `split_markdown.py` writes English navigation), and its size in `manuscript/README.md` updated; all 33 parts confirmed with `split_markdown.py --verify`, byte for byte (934,652 bytes).
@@ -149,7 +157,7 @@ First release, 10 November 2026 (KST): the Korean machine draft of English v1.12
 
 ### Source and run
 - **Source.** English v1.12.0, tag `v1.12.0` at commit 0e94a8d of [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip): the 32 manuscript parts after the table of contents, the six parts of `master-reference/` (Appendix J, v7.14) and `AI_Audit_Due_Diligence_Checklist_v5_3.md` (Appendix I, v5.3) split in two at its section 5. A SHA-256 of each source text is kept with the batch file.
-- **Run.** Message Batch `msgbatch_01GxxbUuDg3t7pPaMY8Xkngt`, 40 requests to claude-opus-5-5 with `max_tokens` 128,000 (the model's maximum output), submitted 10 November 2026 at 14:47:57 KST and reported ended at the 14:53 poll. 40 succeeded; every request stopped on `end_turn`, none on `max_tokens`; 399,585 input and 663,230 output tokens; USD 7.43, the fall in the Console credit balance across the run.
+- **Run.** 40 translation requests with `max_tokens` 128,000 (the model's maximum output), submitted 10 November 2026 at 14:47:57 KST and reported ended at the 14:53 poll. 40 succeeded; every request stopped on `end_turn`, none on `max_tokens`; 399,585 input and 663,230 output tokens; USD 7.43, the fall in the Console credit balance across the run.
 - **Instructions.** Job E of the 10 November 2026 review build (register 한다체; doctrine names in English with the Korean gloss at first use in each file; the closing line in English; fixed terms), updated to v1.12.0. Added for this run, as assumptions awaiting the author's ruling: principal-agent = 본인-대리인 (an AI agent is always 에이전트); compliance theater = 보여주기식 컴플라이언스; Fast AI = 빠른 AI; Three Lines Model = 3선 모델; Punchlist = 펀치리스트; Unknown = 알 수 없음(Unknown).
 - **Recorded error, no effect found.** The instructions for the two instruments, as submitted, named Appendix I as the Master Reference and Appendix J as the Checklist, the reverse of the English README; the correction was made three minutes after submission. The instruments' source texts carry no Appendix I or J label and neither do their translations, and every 부록 I and 부록 J in the manuscript was checked in context and refers to the right instrument. The batch's request IDs carry the swap (I- holds the Master Reference, J- the Checklist); assembly maps them to the right files, and the as-submitted request file is kept.
 
