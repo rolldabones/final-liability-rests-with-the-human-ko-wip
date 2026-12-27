@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.9 (2026-12-28)
+
+Patch release, on Michael Paik's instruction and rulings of 28 December 2026 (KST): the corrections of the English edition v1.14.1 on statements of law, in Korean. Status unchanged: 초벌 번역, 저자 검토 중. No native reviewer has read these changes. A further December release, on his instruction of the same day.
+
+- **Chapter 3 (제3장):** the end of *X.AI LLC v. Weiser*, and that the effect of the stay is Unknown (알 수 없음).
+- **Chapters 15, 19 and 20, Appendix D (D10) and Appendix F (F6):** on whom the AI Act's obligations fall, the two-day limit for critical infrastructure and the deployer's own duty to inform (Article 26(5)).
+- **Appendix J, `AI_GRC_Master_Reference_v7_14_KO.md`, and Appendix I, `AI_Audit_Due_Diligence_Checklist_v5_3_KO.md`:** statements of European Union law corrected in place, to match the English corrections of the same date. Step 1 of the role test in Part 0 read "or" where the English has "and". Versions and filenames do not move, and each carries a dated 정정 주석.
+- **Checks:** files of record and reading parts changed together; `split_markdown.py --verify` confirms that the parts rebuild both byte for byte (manuscript 944,772 bytes). README and `CITATION.cff` to v0.3.9.
+
 ## v0.3.8 (2026-12-19)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The translation and its status are unchanged: 초벌 번역, 저자 검토 중. A further December release, as an exception to one release per repository per month.
