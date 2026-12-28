@@ -2,6 +2,15 @@
 
 All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
 
+## v0.3.10 (2026-12-28)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. Status unchanged: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
+
+- **Appendix I, question 2.14:** 영향을 받는 사람 (affected persons) in place of 이용자 (users), in the question and the check, as the English has it.
+- **Chapter 3 (제3장):** the United States is identified as a plaintiff by intervention, as in English v1.14.2.
+- **`CITATION.cff`:** the English source, v1.12.0, is dated 10 November 2026 again; v0.3.9 had overwritten the date.
+- **README:** both statements of scope record the corrections of English v1.14.1. README and `CITATION.cff` to v0.3.10. The Korean changes have not been read by a native reviewer.
+
 ## v0.3.9 (2026-12-28)
 
 Patch release, on Michael Paik's instruction and rulings of 28 December 2026 (KST): the corrections of the English edition v1.14.1 on statements of law, in Korean. Status unchanged: 초벌 번역, 저자 검토 중. No native reviewer has read these changes. A further December release, on his instruction of the same day.
