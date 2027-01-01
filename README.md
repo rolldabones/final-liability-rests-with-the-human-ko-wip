@@ -7,9 +7,9 @@
 **백선우**
 GRC Solutions Korea 설립자
 
-**v0.3.10 · 2026년 12월 28일 · 라이선스: [CC BY-NC-SA 4.0](LICENSE.md) · 변경 기록: [CHANGELOG.md](CHANGELOG.md) · [English edition](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip)**
+**v0.3.11 · 2027년 1월 2일 · 라이선스: [CC BY-NC-SA 4.0](LICENSE.md) · 변경 기록: [CHANGELOG.md](CHANGELOG.md) · [English edition](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip)**
 
-> **번역 및 검토 현황: 초벌 번역, 저자 검토 중 (machine draft under the author's review).** 이 저장소의 한국어판은 영문 원고를 AI로 번역한 초벌 번역본으로, 현재 저자의 검토가 진행 중입니다. 아직 최종 번역본은 아니며, 검토가 완료되기 전까지는 영어 원문을 공식 기준으로 합니다. 한국어판과 영어 원문 사이에 차이가 있는 경우 영어 원문이 우선합니다.
+> **번역 및 검토 현황: 검토 중인 번역본 (working translation, in review).** 이 저장소의 한국어판은 영문 원고를 AI로 번역한 초벌 번역본으로, 현재 저자의 검토가 진행 중입니다. 아직 최종 번역본은 아니며, 검토가 완료되기 전까지는 영어 원문을 공식 기준으로 합니다. 한국어판과 영어 원문 사이에 차이가 있는 경우 영어 원문이 우선합니다.
 
 [English below](#english)
 
@@ -52,7 +52,7 @@ GRC Solutions Korea 설립자
 
 ## 인용
 
-> 백선우(Son-U Michael Paik). 『최종 책임은 인간이 진다』(*Final Liability Rests with the Human*, 한국어판), v0.3.10, 초벌 번역, 저자 검토 중. GRC Solutions Korea, 2026. https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip
+> 백선우(Son-U Michael Paik). 『최종 책임은 인간이 진다』(*Final Liability Rests with the Human*, 한국어판), v0.3.11, 검토 중인 번역본. GRC Solutions Korea, 2027. https://github.com/rolldabones/final-liability-rests-with-the-human-ko-wip
 
 내용을 인용할 때는 기준 텍스트인 영어판을 인용해 주십시오. 기계가 읽을 수 있는 인용 정보는 [CITATION.cff](CITATION.cff)에 있습니다.
 
@@ -64,7 +64,7 @@ GRC Solutions Korea 설립자
 
 ## English
 
-**Status: 초벌 번역, 저자 검토 중 (machine draft under the author's review).** This repository holds the Korean edition of *Final Liability Rests with the Human*, translated from English v1.12.0 (10 November 2026), with Chapter 15 carrying the correction of English v1.12.3 (16 November 2026) in translation, and the corrections of English v1.12.4 to v1.12.6 carried the same day as the CHANGELOG records; Chapters 3 and 14 carry the correction of English v1.12.13 (8 December 2026), and Chapter 15 carries the section added in English v1.12.14. The corrections to statements of law in English v1.14.1 (28 December 2026) are carried in the manuscript and in Appendices I and J. On 25 November 2026, after feedback from Korean readers, the Korean title became 최종 책임은 인간이 진다 (previously 최종 책임은 인간에게 있다), the subtitle was revised and the Korean README moved to the polite register (합니다체); the manuscript stays in 한다체. It is a machine draft that the author is reviewing line by line, not a finished translation. Until that review is complete, the [English edition](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) is the text of record and governs wherever the two differ.
+**Status: 검토 중인 번역본 (working translation, in review).** This repository holds the Korean edition of *Final Liability Rests with the Human*, translated from English v1.12.0 (10 November 2026), with Chapter 15 carrying the correction of English v1.12.3 (16 November 2026) in translation, and the corrections of English v1.12.4 to v1.12.6 carried the same day as the CHANGELOG records; Chapters 3 and 14 carry the correction of English v1.12.13 (8 December 2026), and Chapter 15 carries the section added in English v1.12.14. The corrections to statements of law in English v1.14.1 (28 December 2026) are carried in the manuscript and in Appendices I and J. On 25 November 2026, after feedback from Korean readers, the Korean title became 최종 책임은 인간이 진다 (previously 최종 책임은 인간에게 있다), the subtitle was revised and the Korean README moved to the polite register (합니다체); the manuscript stays in 한다체. It is a machine draft that the author is reviewing line by line, not a finished translation. Until that review is complete, the [English edition](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip) is the text of record and governs wherever the two differ.
 
 **What is here.** The manuscript of record, `Final_Liability_Rests_with_the_Human_KO.md` (Preface, 22 chapters, Conclusion, Epilogue and Appendices D, E, F, H, K, L and N), with 33 reading parts under `manuscript/` that correspond one for one to the parts of English v1.12.0 and rebuild the file of record byte for byte. Appendix I, the AI Audit and Due Diligence Checklist v5.3, and Appendix J, the AI GRC Master Reference v7.14 (six reading parts under `master-reference/`), are translated alongside. Appendix M, the GRC Workbook, stays in English in [grc-workbook](https://github.com/rolldabones/grc-workbook).
 

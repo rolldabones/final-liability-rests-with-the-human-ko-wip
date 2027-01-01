@@ -1,6 +1,13 @@
 # Changelog
 
-All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the author's line review is complete: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
+All notable changes to this repository are documented here. Versioning follows [Semantic Versioning](https://semver.org/). The README, CITATION.cff and this file version in lockstep; prior versions are superseded, never silently overwritten. Status until the review is complete: 검토 중인 번역본 (working translation, in review); until v0.3.10, 초벌 번역, 저자 검토 중 (machine draft under the author's review).
+
+## v0.3.11 (2027-01-02)
+
+Patch release: the name of the status, on Michael Paik's instruction of 2 January 2027 (KST). No translated passage changes.
+
+- **Status:** 검토 중인 번역본 (working translation, in review), in the README, `CITATION.cff`, `LICENSE.md`, the manuscript, Appendices I and J and their reading parts. Each head note still says that the text was translated by machine, that it is not finished and that the English edition governs.
+- README and `CITATION.cff` to v0.3.11.
 
 ## v0.3.10 (2026-12-28)
 

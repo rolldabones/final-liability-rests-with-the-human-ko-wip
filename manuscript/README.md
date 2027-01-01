@@ -1,6 +1,6 @@
 # 최종 책임은 인간이 진다: 읽기 색인
 
-[Final_Liability_Rests_with_the_Human_KO.md](../Final_Liability_Rests_with_the_Human_KO.md)에서 파생되었으며, 인용하거나 내려받을 때는 그 파일을 기준 파일로 사용합니다. 각 부분은 영어판의 같은 이름 부분과 대응합니다. 각 부분은 기준 텍스트를 그대로 담고 있으며, 추가된 줄은 각 부분의 앞뒤에 있는 탐색 블록뿐입니다. 상태: 초벌 번역, 저자 검토 중 (machine draft under the author's review).
+[Final_Liability_Rests_with_the_Human_KO.md](../Final_Liability_Rests_with_the_Human_KO.md)에서 파생되었으며, 인용하거나 내려받을 때는 그 파일을 기준 파일로 사용합니다. 각 부분은 영어판의 같은 이름 부분과 대응합니다. 각 부분은 기준 텍스트를 그대로 담고 있으며, 추가된 줄은 각 부분의 앞뒤에 있는 탐색 블록뿐입니다. 상태: 검토 중인 번역본 (working translation, in review).
 
 Derived from [Final_Liability_Rests_with_the_Human_KO.md](../Final_Liability_Rests_with_the_Human_KO.md), which remains the source of record and the file to cite or download.
 
